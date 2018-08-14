@@ -4,4 +4,4 @@ Feel free to contribute and if you have questions please feel free to open an [i
 
 INDEX: 
 
-[Setting Up AWS](https://github.com/js-mode/website/wiki/Setting-Up-AWS-Website)
+[Setting Up AWS](https://github.com/bundlebee/bundle-bee/wiki/Setting-Up-AWS)
