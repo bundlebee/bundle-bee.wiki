@@ -4,6 +4,6 @@ Feel free to contribute and if you have questions please feel free to open an [i
 
 INDEX: 
 
-[Setting Up AWS](https://github.com/bundlebee/bundle-bee/wiki/Setting-Up-AWS)
-[Local Installation](https://github.com/bundlebee/bundle-bee/wiki/Local-Installation)
-[Troubleshooting](https://github.com/bundlebee/bundle-bee/wiki/Troubleshooting)
+[Setting Up AWS](https://github.com/bundlebee/bundle-bee/wiki/Setting-Up-AWS)       
+[Local Installation](https://github.com/bundlebee/bundle-bee/wiki/Local-Installation)    
+[Troubleshooting](https://github.com/bundlebee/bundle-bee/wiki/Troubleshooting)    
